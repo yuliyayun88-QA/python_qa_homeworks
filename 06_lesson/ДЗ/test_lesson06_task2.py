@@ -14,7 +14,7 @@ def test_session_storage_auth():
     # Установите cookie пользователя 1.
     driver.add_cookie({
         "name": "SESSION",
-        "value": "OGUxZjM3OGQtYjYwMy00MDdjLTkyNjktM2ZmMjllYmIwZWU2",
+        "value": "YTUyMjRiZjQtMmZlNi00ODhjLWEwZjUtOTQxNzg4NmJkNTAx",
         "domain": "gitflic.ru"
     })
     driver.add_cookie({

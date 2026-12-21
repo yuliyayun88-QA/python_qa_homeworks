@@ -9,7 +9,7 @@ def driver():
     driver.get("https://gitflic.ru/")
     driver.add_cookie({
         "name": "SESSION",
-        "value": "NzY1MTEzNDgtNzhhYS00ZGU0LWFjOWUtYTg3NTIyN2IzMzA0",
+        "value": "YTUyMjRiZjQtMmZlNi00ODhjLWEwZjUtOTQxNzg4NmJkNTAx",
         "domain": "gitflic.ru"
     })
     driver.add_cookie({
