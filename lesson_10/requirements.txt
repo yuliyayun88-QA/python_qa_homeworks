@@ -1,0 +1,4 @@
+pytest==9.1.0
+flake8
+selenium==4.54.0
+allure-pytest

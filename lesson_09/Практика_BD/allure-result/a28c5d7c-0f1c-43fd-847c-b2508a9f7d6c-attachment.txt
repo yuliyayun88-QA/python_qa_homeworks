@@ -1,0 +1,3 @@
+{'name': "QA Студия 'ТестировщикЪ'", 'description': 'Качественное тестирование для успешных проектов', 'is_active': True}
+Create result: {'id': 1100, 'name': 'Autotest', 'description': 'Descr', 'is_active': True}
+{'name': "QA Студия 'ТестировщикЪ'", 'description': 'Качественное тестирование для успешных проектов', 'is_active': True}
