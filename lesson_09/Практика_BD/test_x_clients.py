@@ -120,7 +120,7 @@ def test_deactivate():
 
     db.delete(max_id)
     # Проверяем, что у компании статус «неактивная»
-    assert body["is_active"] == False
+    assert body["is_active"] is False
 
 
 def test_deactivate_and_activate_back():
@@ -134,4 +134,4 @@ def test_deactivate_and_activate_back():
     body_a = api.set_active_state(max_id, True)
     db.delete(max_id)
     # Проверяем, что компания активная
-    assert body_a["is_active"] == True
+    assert body_a["is_active"] is True
